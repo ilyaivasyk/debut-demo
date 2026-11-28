@@ -33,7 +33,7 @@
       <p>Вебверсію розміщено на GitHub Pages. Під час її відкриття GitHub може обробляти технічні дані запиту відповідно до своєї <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">політики конфіденційності</a>. Якщо ви відкриваєте зовнішнє посилання, до відповідного сайту застосовується його власна політика.</p>
 
       <h2>Ваш вибір і зв’язок</h2>
-      <p>Ви можете видалити локальні ігрові дані, очистивши дані сайту у браузері або видаливши застосунок з iPhone. Це не скасовує підписку Apple; керуйте нею в налаштуваннях Apple Account. З питаннями щодо цієї політики звертайтеся до <a href="https://github.com/ilyaivasyk/chess-opening-trainer">автора проєкту</a>.</p>
+      <p>Ви можете видалити локальні ігрові дані, очистивши дані сайту у браузері або видаливши застосунок з iPhone. Це не скасовує підписку Apple; керуйте нею в налаштуваннях Apple Account. З питаннями щодо цієї політики звертайтеся до <a href="https://github.com/ilyaivasyk">автора проєкту</a>.</p>
     </section>
 
     <section id="en" lang="en" hidden>
@@ -52,15 +52,36 @@
       <p>GitHub Pages hosts the web version. When you open it, GitHub may process technical request data under its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>. External sites have their own privacy policies when you follow their links.</p>
 
       <h2>Your choices and contact</h2>
-      <p>You can delete locally saved game data by clearing the site's data in your browser or deleting the iPhone app. This does not cancel an Apple subscription; manage that in Apple Account settings. For questions about this policy, contact the <a href="https://github.com/ilyaivasyk/chess-opening-trainer">project maintainer</a>.</p>
+      <p>You can delete locally saved game data by clearing the site's data in your browser or deleting the iPhone app. This does not cancel an Apple subscription; manage that in Apple Account settings. For questions about this policy, contact the <a href="https://github.com/ilyaivasyk">project maintainer</a>.</p>
+    </section>
+    <section id="de" lang="de" hidden>
+      <h1>Datenschutzerklärung für Debut</h1>
+      <p class="updated">Diese Erklärung gilt für die iPhone-App Debut und die Web-App.</p>
+
+      <h2>Spieldaten</h2>
+      <p>Schachpartien und Analysen laufen auf Ihrem Gerät. Die Schach-Engine ist in der App enthalten. Die App bietet keine Benutzerkonten und enthält keine Werbung oder Analysewerkzeuge zur Nutzungsmessung. Die App sendet uns keine Züge, Partien oder Ergebnisse.</p>
+      <p>Die App speichert Ihre Sprachauswahl, das Brettdesign, die Toneinstellungen, Markierungen für angesehene Theorie, die geschätzte Spielstärke und das Partiearchiv auf Ihrem Gerät. Das Partiearchiv enthält Züge, Ergebnisse und Spieleinstellungen. Es bleibt nach dem Schließen der App oder dem Neuladen der Seite erhalten. Sie können gespeicherte Partien nachspielen und die PGN-Notation kopieren. Nach der ersten Partie zur Einschätzung der Spielstärke wird das Zwischenergebnis bis zum Abschluss der zweiten Partie gespeichert. Die Analysedaten bleiben nur im Speicher, solange die App läuft. Wenn Sie die App- oder Browserdaten löschen, werden auch die lokal gespeicherten Daten gelöscht.</p>
+
+      <h2>Abonnements in der iPhone-App</h2>
+      <p>Im aktuellen Webtest gibt es keine Käufe oder Abonnements. Die Partieanalyse ist kostenlos. Die folgenden Informationen gelten für die geplante iPhone-App.</p>
+      <p>Apple wickelt Käufe im App Store ab. Die App erhält über StoreKit Produktinformationen und den bestätigten Status Ihres Abonnements, um den Zugang zu Pro freizuschalten. Die App erhält weder Ihre Zahlungskartendaten noch die Daten Ihres Apple Accounts. Apple erläutert den Umgang mit App-Store-Käufen in seinen <a href="https://www.apple.com/legal/privacy/data/en/itunes-store/">Datenschutzinformationen</a>.</p>
+
+      <h2>Web-App und externe Links</h2>
+      <p>Die Web-App wird bei GitHub Pages gehostet. Beim Aufruf kann GitHub technische Anfragedaten gemäß seiner <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung</a> verarbeiten. Wenn Sie einem externen Link folgen, gilt die Datenschutzerklärung der entsprechenden Website.</p>
+
+      <h2>Ihre Möglichkeiten und Kontakt</h2>
+      <p>Sie können lokal gespeicherte Spieldaten löschen, indem Sie die Websitedaten im Browser löschen oder die iPhone-App entfernen. Ihr Apple-Abonnement läuft dabei weiter. Verwalten Sie es in den Einstellungen Ihres Apple Accounts. Fragen zu dieser Erklärung beantwortet der <a href="https://github.com/ilyaivasyk">Projektbetreiber</a>.</p>
     </section>
     <script>
       function showPolicyLanguage() {
         const hash = location.hash.slice(1)
-        const locale = hash === 'uk' || hash === 'en' ? hash : navigator.language.toLowerCase().startsWith('uk') ? 'uk' : 'en'
-        document.getElementById('uk').hidden = locale !== 'uk'
-        document.getElementById('en').hidden = locale !== 'en'
+        const supported = ['uk', 'en', 'de']
+        const languages = navigator.languages?.length ? navigator.languages : [navigator.language]
+        const preferred = languages.map(tag => tag.toLowerCase().split('-')[0]).find(tag => supported.includes(tag))
+        const locale = supported.includes(hash) ? hash : preferred ?? 'en'
+        for (const lang of supported) document.getElementById(lang).hidden = locale !== lang
         document.documentElement.lang = locale
+        document.title = document.getElementById(locale).querySelector('h1').textContent
       }
       addEventListener('hashchange', showPolicyLanguage)
       showPolicyLanguage()
