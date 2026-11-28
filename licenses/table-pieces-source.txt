@@ -1,0 +1,29 @@
+Tabletop chess pieces • CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Five piece types use meshes from Chess Set by Riley Queen, published by Poly Haven.
+https://polyhaven.com/a/chess_set
+Original geometry sources:
+3e21ecd0c2ffb703dfdb3f3ea7a379c1dbd4ec513ba2cb8e6cb1e5f276d7eb91  https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/chess_set/chess_set_1k.gltf
+c73476fd032a2cb4a9c256f70573eed260708132fdc42fec161c6216711560b3  https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/chess_set/chess_set.bin
+
+Queen meshes use Chess set on wooden board (Staunton, 55 mm squares) by Innerscene.
+https://www.innerscene.com/tools/library/3d-parts/chess-set-on-wooden-board-staunton-55-mm-squares-e8cb8542
+Original geometry source:
+d698fc1ab40c0f607dda9a1d8ef0078e6e142bda975ea6c43ed53926cae56220  https://files.innerscene.com/library/chess-set-on-wooden-board-staunton-55-mm-squares-e8cb8542/8adf46f8c1f0c40e2dae/chess-set-on-wooden-board-staunton-55-mm-squares.glb
+
+Adaptation: isolated meshes rendered with an orthographic camera directly overhead.
+Maple and walnut colours, wood grain and diffuse shadows were applied at render time.
+The following 160 x 160 WebP assets are distributed with the app.
+5381c472f9516e6cf01d48bc61b81386e2707b9fcab1df753f4725ee7d452ec5  table-pieces/bB.webp
+02a967b7391bdc6bf0bc811c95158de678240165e0dc83721075a8c71e8a0906  table-pieces/bK.webp
+ec443cd63677f2b216fc54869a5304d191ff727b1638874e3773c5475afceeb6  table-pieces/bN.webp
+6c32220a6edb99cc6263d050e0008e413ded9e5f9bdf7609228709c8718c7a81  table-pieces/bP.webp
+c78bdec1b59dbfe46b2906937f2085466443389bf57e932d2fb0b36a0d13eeec  table-pieces/bQ.webp
+91a475093df842c1c43b44946926f22f18a2045a1f5a6cc6d7e891b1b2d44230  table-pieces/bR.webp
+002d4507f2b10a789c9fe09eddaaf521895968d054679eccdc72209913c33575  table-pieces/wB.webp
+8b25546c41cc9d35b819297398773b1e1aa16395ee04d1610120ee6975506c23  table-pieces/wK.webp
+876d61f63110aa00d0540b55a8ea8a9fbba828cc42ad2bee38bc2d5654ebbc20  table-pieces/wN.webp
+c44431b36ac8b72e210d5cbacd31cbdf93952715ef820c58cb07a18cafd5f4dc  table-pieces/wP.webp
+0834d29356298c83fdf28a8bc0f6e7da6f0b73e5f238204187f31a157ad3ba24  table-pieces/wQ.webp
+cc8adabacfeca217944f2ad70058498a54b62ded1224597f2080b5a9515e1e0b  table-pieces/wR.webp
