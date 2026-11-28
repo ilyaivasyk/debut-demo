@@ -1,0 +1,244 @@
+{
+  "chessnut": {
+    "revision": "2b8eaf14a31edad7e9deb53b1473e1d4857868a9",
+    "license": "Apache-2.0",
+    "author": "Alexis Luengas"
+  },
+  "lucide": {
+    "version": "0.468.0",
+    "revision": "f12b0de177fbc2a6795e99be065887e72b237123",
+    "license": "ISC + inherited Feather MIT"
+  },
+  "files": [
+    {
+      "group": "ui",
+      "name": "gauge",
+      "url": "https://raw.githubusercontent.com/lucide-icons/lucide/f12b0de177fbc2a6795e99be065887e72b237123/icons/gauge.svg",
+      "sha256": "d7710543a5085c5a61d0bbac1da8b89ef28e541b38ed739357991dff33d475b5"
+    },
+    {
+      "group": "ui",
+      "name": "graduation-cap",
+      "url": "https://raw.githubusercontent.com/lucide-icons/lucide/f12b0de177fbc2a6795e99be065887e72b237123/icons/graduation-cap.svg",
+      "sha256": "326b4a1c18429509a697cbc0c49fdfcf9316da34bcf581569c2fc73cc772b86f"
+    },
+    {
+      "group": "ui",
+      "name": "home",
+      "url": "https://raw.githubusercontent.com/lucide-icons/lucide/f12b0de177fbc2a6795e99be065887e72b237123/icons/house.svg",
+      "sha256": "1d3bb0587b8ffbe5e59de3436f880785c3eec7911bd06aabd7932195448b120b"
+    },
+    {
+      "group": "ui",
+      "name": "arrow-left",
+      "url": "https://raw.githubusercontent.com/lucide-icons/lucide/f12b0de177fbc2a6795e99be065887e72b237123/icons/arrow-left.svg",
+      "sha256": "c5f4b88076108eb1a0d95336e1aa7e7bb1419a3a92af96f6247d88cd3456f933"
+    },
+    {
+      "group": "ui",
+      "name": "rotate-ccw",
+      "url": "https://raw.githubusercontent.com/lucide-icons/lucide/f12b0de177fbc2a6795e99be065887e72b237123/icons/rotate-ccw.svg",
+      "sha256": "622685386ab4017eabfde01cd74550a20b1924df233b353f73b6b155371f2afd"
+    },
+    {
+      "group": "ui",
+      "name": "arrow-right",
+      "url": "https://raw.githubusercontent.com/lucide-icons/lucide/f12b0de177fbc2a6795e99be065887e72b237123/icons/arrow-right.svg",
+      "sha256": "288397fdb73bb4f783cf9eabb726ff47357df1d4e3f1201dd748090579f108b9"
+    },
+    {
+      "group": "ui",
+      "name": "book-open",
+      "url": "https://raw.githubusercontent.com/lucide-icons/lucide/f12b0de177fbc2a6795e99be065887e72b237123/icons/book-open.svg",
+      "sha256": "a5eb669f66989fdbc003b1689ebc93769b3b9d680f840573f2a3ac268756f894"
+    },
+    {
+      "group": "ui",
+      "name": "check",
+      "url": "https://raw.githubusercontent.com/lucide-icons/lucide/f12b0de177fbc2a6795e99be065887e72b237123/icons/check.svg",
+      "sha256": "7f33acc9a77a61659531044525fc008edebe215bf4dcf1c789c8674ad3277db0"
+    },
+    {
+      "group": "ui",
+      "name": "star",
+      "url": "https://raw.githubusercontent.com/lucide-icons/lucide/f12b0de177fbc2a6795e99be065887e72b237123/icons/star.svg",
+      "sha256": "c59da86b889569387db28e69ad00a89f96af22863ad9eea9aa12c4876a14338c"
+    },
+    {
+      "group": "ui",
+      "name": "arrow-up-right",
+      "url": "https://raw.githubusercontent.com/lucide-icons/lucide/f12b0de177fbc2a6795e99be065887e72b237123/icons/arrow-up-right.svg",
+      "sha256": "50b2503b9d11881142255466b7e3461d022b919735841c321d72003ac9959fe1"
+    },
+    {
+      "group": "ui",
+      "name": "crown",
+      "url": "https://raw.githubusercontent.com/lucide-icons/lucide/f12b0de177fbc2a6795e99be065887e72b237123/icons/crown.svg",
+      "sha256": "544c1b6181749ae4b4c98861a5a6ed1242940239cda97cc13c74e84a03fd68c0"
+    },
+    {
+      "group": "ui",
+      "name": "equal",
+      "url": "https://raw.githubusercontent.com/lucide-icons/lucide/f12b0de177fbc2a6795e99be065887e72b237123/icons/equal.svg",
+      "sha256": "4880b6c8a80f4a36478ca5f9f2c162ff7a0a1e29360efadf2fce66ded52e14a0"
+    },
+    {
+      "group": "ui",
+      "name": "flag",
+      "url": "https://raw.githubusercontent.com/lucide-icons/lucide/f12b0de177fbc2a6795e99be065887e72b237123/icons/flag.svg",
+      "sha256": "73d58bafed0501f646bdbb015cbb4de22142836f7ff1f60c1c6bd3b0b72d81db"
+    },
+    {
+      "group": "license",
+      "name": "chessnut.txt",
+      "url": "https://raw.githubusercontent.com/LexLuengas/chessnut-pieces/2b8eaf14a31edad7e9deb53b1473e1d4857868a9/LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "group": "license",
+      "name": "chessnut-copyright.txt",
+      "url": "https://raw.githubusercontent.com/LexLuengas/chessnut-pieces/2b8eaf14a31edad7e9deb53b1473e1d4857868a9/COPYRIGHT.txt",
+      "sha256": "a66f251bcdb99479c102695a75ba292244ccf45f1f2710af552acdf4887e4f90"
+    },
+    {
+      "group": "license",
+      "name": "lucide.txt",
+      "url": "https://raw.githubusercontent.com/lucide-icons/lucide/f12b0de177fbc2a6795e99be065887e72b237123/LICENSE",
+      "sha256": "1e7290b35280a048667bbf0ebabac1c7fd52a75300e8b2946ac165715997f2bc"
+    },
+    {
+      "group": "license",
+      "name": "feather.txt",
+      "url": "https://raw.githubusercontent.com/feathericons/feather/v4.29.2/LICENSE",
+      "sha256": "308028e93fcf84972523cdf6e616f73168546b4953895f516d01287f16fe7bee"
+    },
+    {
+      "group": "pieces",
+      "name": "bB",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Chess_bdt45.svg",
+      "descriptionUrl": "https://commons.wikimedia.org/w/index.php?title=File:Chess_bdt45.svg&oldid=1122092772",
+      "fileTimestamp": "2021-12-13T19:07:28Z",
+      "sha1": "da6dd1b5ef629bacebbd2ce26c7d81ba8a205587",
+      "sha256": "ba67da76ce919addc60ecb8b46801def073dd54149b2c038a2d07a16d904d5e4"
+    },
+    {
+      "group": "pieces",
+      "name": "wB",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Chess_blt45.svg",
+      "descriptionUrl": "https://commons.wikimedia.org/w/index.php?title=File:Chess_blt45.svg&oldid=1122092843",
+      "fileTimestamp": "2022-07-28T15:24:56Z",
+      "sha1": "35dd477dc22636bfcc559a01f75b00369205ffda",
+      "sha256": "1d7beace24d455c923ee80d27125963eaf0287b956c5576dbf790c97ac0b97eb"
+    },
+    {
+      "group": "pieces",
+      "name": "bK",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Chess_kdt45.svg",
+      "descriptionUrl": "https://commons.wikimedia.org/w/index.php?title=File:Chess_kdt45.svg&oldid=1122093852",
+      "fileTimestamp": "2020-12-10T11:39:11Z",
+      "sha1": "b1165ef85a3df6f1af2549ab0af78ab21b540e8a",
+      "sha256": "025eea92e0ef8eb1fd06b1c58d0d112948f08bf66cea6b5d003659569949b41c"
+    },
+    {
+      "group": "pieces",
+      "name": "wK",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Chess_klt45.svg",
+      "descriptionUrl": "https://commons.wikimedia.org/w/index.php?title=File:Chess_klt45.svg&oldid=1122093902",
+      "fileTimestamp": "2022-09-11T23:42:28Z",
+      "sha1": "2c7569b837971207e40f7148e2b2086aaf8e4bbd",
+      "sha256": "56f55c784843b1ac272b8745d740aa2a3e6c585513ef889978916f88e5d0b70b"
+    },
+    {
+      "group": "pieces",
+      "name": "bN",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Chess_ndt45.svg",
+      "descriptionUrl": "https://commons.wikimedia.org/w/index.php?title=File:Chess_ndt45.svg&oldid=1122094232",
+      "fileTimestamp": "2021-12-13T19:15:07Z",
+      "sha1": "3c79cbbda76bcf1d4e4062cef6dd3b58a250a562",
+      "sha256": "735cc58315b123a56632d4877a6b976c827481fa97bf9a5c8f459ec969bc2549"
+    },
+    {
+      "group": "pieces",
+      "name": "wN",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Chess_nlt45.svg",
+      "descriptionUrl": "https://commons.wikimedia.org/w/index.php?title=File:Chess_nlt45.svg&oldid=1122094287",
+      "fileTimestamp": "2021-12-13T19:17:11Z",
+      "sha1": "3a2253429c0e39863b3f5ecf447209dccecdc337",
+      "sha256": "5486791207156f7ae8b8678187648df45085d726334c2862e73b077dea00641e"
+    },
+    {
+      "group": "pieces",
+      "name": "bP",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Chess_pdt45.svg",
+      "descriptionUrl": "https://commons.wikimedia.org/w/index.php?title=File:Chess_pdt45.svg&oldid=1030603507",
+      "fileTimestamp": "2020-12-11T12:44:02Z",
+      "sha1": "0a6d2f3dc6327a02ca591bc489d701fbff228138",
+      "sha256": "4413bf7c18a341f9723d97e6f92c985e30b6167b037e80842cea59b7541bb074"
+    },
+    {
+      "group": "pieces",
+      "name": "wP",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Chess_plt45.svg",
+      "descriptionUrl": "https://commons.wikimedia.org/w/index.php?title=File:Chess_plt45.svg&oldid=1218934628",
+      "fileTimestamp": "2020-12-11T12:45:42Z",
+      "sha1": "09d59e2770fcee23722ac53b26e875f76d2c1eb1",
+      "sha256": "cc7de30708dcec8f4d593a89d10893d5f9c063682039a1c441e86c44cf2096db"
+    },
+    {
+      "group": "pieces",
+      "name": "bQ",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Chess_qdt45.svg",
+      "descriptionUrl": "https://commons.wikimedia.org/w/index.php?title=File:Chess_qdt45.svg&oldid=997858038",
+      "fileTimestamp": "2021-04-26T22:46:36Z",
+      "sha1": "ed72e75b7bdbf880a3c9bee053c8786cfab8bdb9",
+      "sha256": "70191a3fbc729ef629661e2419a66ab8024c49277aab8ccae3a5ef61372ab802"
+    },
+    {
+      "group": "pieces",
+      "name": "wQ",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Chess_qlt45.svg",
+      "descriptionUrl": "https://commons.wikimedia.org/w/index.php?title=File:Chess_qlt45.svg&oldid=1122094769",
+      "fileTimestamp": "2021-04-26T22:48:20Z",
+      "sha1": "e638eb28ec25007b9f8fac8476bdf6ae1fc5a0ee",
+      "sha256": "b72b864e2a5b6c8f8afb7f260130c10e649ff063f4ef58190c00a35c56364327"
+    },
+    {
+      "group": "pieces",
+      "name": "bR",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Chess_rdt45.svg",
+      "descriptionUrl": "https://commons.wikimedia.org/w/index.php?title=File:Chess_rdt45.svg&oldid=997857576",
+      "fileTimestamp": "2021-12-13T19:15:55Z",
+      "sha1": "bd0e866f1e6da8e3d6f9c0b356b60fc58391aff6",
+      "sha256": "6abf617a9e26902e0734d85897c9ca55e29d7be2928142aa21032c38967e34ba"
+    },
+    {
+      "group": "pieces",
+      "name": "wR",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Chess_rlt45.svg",
+      "descriptionUrl": "https://commons.wikimedia.org/w/index.php?title=File:Chess_rlt45.svg&oldid=1122094886",
+      "fileTimestamp": "2021-12-13T19:16:41Z",
+      "sha1": "126b7779885b87e87acc713474587732711bc8d3",
+      "sha256": "4d42ab45afd862c704eb9b35317102d453a7a6b9b71d40f18958c8eadc829e4b"
+    },
+    {
+      "group": "ui",
+      "name": "thumbs-up",
+      "url": "https://raw.githubusercontent.com/lucide-icons/lucide/f12b0de177fbc2a6795e99be065887e72b237123/icons/thumbs-up.svg",
+      "sha256": "f66a57d3b8491f866e7da9375c04b9b7627a4ed898fbfe1a0a331dc12b16fbd8"
+    },
+    {
+      "group": "license",
+      "name": "cburnett.txt",
+      "url": "https://commons.wikimedia.org/w/index.php?title=File:Chess_nlt45.svg&oldid=1122094287",
+      "notice": "Author-selected BSD notice transcribed with attribution and source header.",
+      "sha256": "44cd1f8f23b7185f02239087576e3b201cf34a741cfa8cf3cb5a977dfc7ad670"
+    }
+  ],
+  "cburnett": {
+    "license": "BSD-3-Clause",
+    "author": "Cburnett",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:Cburnett",
+    "licenseChoice": "BSD alternative selected from the original author’s GFDL/BSD/GPL offer on every file description.",
+    "changes": "Original SVG bytes retained; CSS display scaling and result rotation only."
+  }
+}
