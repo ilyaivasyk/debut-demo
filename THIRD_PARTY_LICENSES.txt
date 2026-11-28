@@ -1677,20 +1677,27 @@ Original geometry source:
 d698fc1ab40c0f607dda9a1d8ef0078e6e142bda975ea6c43ed53926cae56220  https://files.innerscene.com/library/chess-set-on-wooden-board-staunton-55-mm-squares-e8cb8542/8adf46f8c1f0c40e2dae/chess-set-on-wooden-board-staunton-55-mm-squares.glb
 
 Adaptation: isolated meshes rendered with an orthographic camera directly overhead.
-Maple and walnut colours, wood grain and diffuse shadows were applied at render time.
+Maple and walnut grain maps by Jenelle van Heerden, published by Poly Haven (CC0):
+https://polyhaven.com/a/white_maple_veneer
+0cdcb6d726ca7e6039ab0eeb2b1828a0ef188b43c2370972cf6eebeaff76aaa0  https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_maple_veneer/white_maple_veneer_diff_1k.jpg
+https://polyhaven.com/a/black_walnut_veneer_02
+fb123dbccd477791ff911511f1483d0fa87b424f05da852d4c75b3dc19c92b45  https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/black_walnut_veneer_02/black_walnut_veneer_02_diff_1k.jpg
+The grain maps, colour and diffuse shadows were applied at render time. The
+knights face the opposing side. The bishops use a larger footprint and a
+shaded diagonal miter cut for readability from overhead.
 The following 160 x 160 WebP assets are distributed with the app.
-5381c472f9516e6cf01d48bc61b81386e2707b9fcab1df753f4725ee7d452ec5  table-pieces/bB.webp
-02a967b7391bdc6bf0bc811c95158de678240165e0dc83721075a8c71e8a0906  table-pieces/bK.webp
-ec443cd63677f2b216fc54869a5304d191ff727b1638874e3773c5475afceeb6  table-pieces/bN.webp
-6c32220a6edb99cc6263d050e0008e413ded9e5f9bdf7609228709c8718c7a81  table-pieces/bP.webp
-c78bdec1b59dbfe46b2906937f2085466443389bf57e932d2fb0b36a0d13eeec  table-pieces/bQ.webp
-91a475093df842c1c43b44946926f22f18a2045a1f5a6cc6d7e891b1b2d44230  table-pieces/bR.webp
-002d4507f2b10a789c9fe09eddaaf521895968d054679eccdc72209913c33575  table-pieces/wB.webp
-8b25546c41cc9d35b819297398773b1e1aa16395ee04d1610120ee6975506c23  table-pieces/wK.webp
-876d61f63110aa00d0540b55a8ea8a9fbba828cc42ad2bee38bc2d5654ebbc20  table-pieces/wN.webp
-c44431b36ac8b72e210d5cbacd31cbdf93952715ef820c58cb07a18cafd5f4dc  table-pieces/wP.webp
-0834d29356298c83fdf28a8bc0f6e7da6f0b73e5f238204187f31a157ad3ba24  table-pieces/wQ.webp
-cc8adabacfeca217944f2ad70058498a54b62ded1224597f2080b5a9515e1e0b  table-pieces/wR.webp
+e3f7a61a071d5ccbb03883cce572a5e558f9f48fea3bf252a0d2893ef9b515a3  table-pieces/bB.webp
+f0ad850aa097c4c17307a78d26f6fdcf67981f426a322f1c9fd9713cfb4f1db2  table-pieces/bK.webp
+f47c72fc06ad1c2c6691e6cbbc165769463972eadccb4e80245d46ff52829ec4  table-pieces/bN.webp
+24f69426d34ad24a5dcf5c596cf9d12ef4cca939cdc5a99a12e74f77cddb5fdf  table-pieces/bP.webp
+794b5f17df7436fa7171af67d3e2c48f189e917c538a3a177d3acf0b5de178ac  table-pieces/bQ.webp
+470285cb1739eeea3db6281b787dc04a2bef2391fad54acdadab1e2ea6fe9f54  table-pieces/bR.webp
+0220c353db1fb8fcab58b9113254a829ec4d41cca0a3dd76537dfbca16a598c9  table-pieces/wB.webp
+e302b7d5a71490cc3e64e9685b6067b441c8965c96d2a572e294aab8524dc438  table-pieces/wK.webp
+444db2e1236b8d16fc69d5488726d7aa75f6888cf08770166c114196e9803309  table-pieces/wN.webp
+fae7f7304a6dfa36680f12db5aac7cc42f98abe14b7e896c6831a445a9d6dd18  table-pieces/wP.webp
+f81a1fdc5d1e944cbcb5e437a0403286a15dd8267a5b66cf6c0aa93640d269d2  table-pieces/wQ.webp
+ded9858a96ac3f716c9c0f1bfc2a5eb1606486bb29b67326074600328cb9c000  table-pieces/wR.webp
 
 === Kenney Impact Sounds 1.0 (CC0-1.0): SOURCE.txt ===
 

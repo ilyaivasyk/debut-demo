@@ -1,4 +1,4 @@
-const RELEASE = 'v65'
+const RELEASE = 'v66'
 const CACHE_PREFIX = `debut-offline-${self.registration.scope}-${RELEASE.endsWith('-owner') ? 'owner' : 'public'}-`
 const CACHE = `${CACHE_PREFIX}${RELEASE}`
 const CORE = [
@@ -33,7 +33,9 @@ self.addEventListener('install', (event) => {
     const assets = [...new Set([...html.matchAll(/(?:src|href)="(\.\/assets\/[^"]+)"/g)].map((match) => match[1]))]
     if (!assets.length) throw new Error('The app shell has no built assets')
     const cache = await caches.open(CACHE)
-    await cache.addAll([...CORE, ...assets])
+    // Same-URL assets can change between releases, so skip stale HTTP cache entries.
+    const coreRequests = CORE.map(path => new Request(new URL(path, self.location.href), { cache: 'reload' }))
+    await cache.addAll([...coreRequests, ...assets])
     await cache.put('./index.html', response.clone())
     await cache.put('./', response)
   })())
