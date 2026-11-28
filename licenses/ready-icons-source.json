@@ -304,6 +304,30 @@
       "name": "layout-grid",
       "url": "https://raw.githubusercontent.com/lucide-icons/lucide/f12b0de177fbc2a6795e99be065887e72b237123/icons/layout-grid.svg",
       "sha256": "b8903f61d09b1d75e55c71158277d26570962f69c2099446a251871e0a2d6678"
+    },
+    {
+      "group": "ui",
+      "name": "award",
+      "url": "https://raw.githubusercontent.com/lucide-icons/lucide/f12b0de177fbc2a6795e99be065887e72b237123/icons/award.svg",
+      "sha256": "4d9818ae68bb0776cbec9e65d26a33c7854eff600f33fcd6268e67b9d1caa06d"
+    },
+    {
+      "group": "ui",
+      "name": "flame",
+      "url": "https://raw.githubusercontent.com/lucide-icons/lucide/f12b0de177fbc2a6795e99be065887e72b237123/icons/flame.svg",
+      "sha256": "ae5e1d963ac52efe1b1aeb3bc569d6a42abf768416c2646f8c29a82b7b593002"
+    },
+    {
+      "group": "ui",
+      "name": "gem",
+      "url": "https://raw.githubusercontent.com/lucide-icons/lucide/f12b0de177fbc2a6795e99be065887e72b237123/icons/gem.svg",
+      "sha256": "dc83affb60bcf74ebc0391077eb8fdd108c3f7992eda9e6085cd92279e03a839"
+    },
+    {
+      "group": "ui",
+      "name": "medal",
+      "url": "https://raw.githubusercontent.com/lucide-icons/lucide/f12b0de177fbc2a6795e99be065887e72b237123/icons/medal.svg",
+      "sha256": "19a93f0d070d0a04283e2bee11799d3fd73de214936224c5d4141ebe3e119756"
     }
   ],
   "cburnett": {
