@@ -1,4 +1,4 @@
-const RELEASE = 'v76'
+const RELEASE = 'v77'
 const CACHE_PREFIX = `debut-offline-${self.registration.scope}-${RELEASE.endsWith('-owner') ? 'owner' : 'public'}-`
 const CACHE = `${CACHE_PREFIX}${RELEASE}`
 const CORE = [
