@@ -1,8 +1,9 @@
-const RELEASE = 'v75'
+const RELEASE = 'v76'
 const CACHE_PREFIX = `debut-offline-${self.registration.scope}-${RELEASE.endsWith('-owner') ? 'owner' : 'public'}-`
 const CACHE = `${CACHE_PREFIX}${RELEASE}`
 const CORE = [
   './puzzles/free.json',
+  './puzzle-pieces/wooden-trail.webp',
   ...['r', 'b', 'n', 'q', 'k', 'p'].map(piece => `./puzzle-pieces/${piece}.webp`),
   './privacy.html', './THIRD_PARTY_LICENSES.txt', './licenses/brilliant-chess.txt', './manifest.webmanifest?v=30',
   './licenses/cburnett.txt', './licenses/chessnut.txt', './licenses/chessnut-copyright.txt', './licenses/lucide.txt', './licenses/feather.txt', './licenses/ready-icons-source.json',
